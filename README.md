@@ -1,5 +1,7 @@
 # Tic Tac Play
 
+[Play on Vercel](https://tic-tac-play-theta.vercel.app/)
+
 A two-player tic-tac-toe game for one screen. X starts each round. Play with a mouse, touch, or Tab and Enter / Space. Three in a row wins. The game highlights every completed line and counts each round once.
 
 - **Restart round** clears an unfinished board and keeps the scores.
@@ -30,7 +32,7 @@ See the [interview guide](INTERVIEW.md), [visual checks](design-qa.md) and [veri
 
 ## Vercel
 
-After approval to publish, run `npx vercel --prod` from this folder. Sign in, select the intended account, use the project name `tic-tac-play`, and accept the Next.js defaults with Node 24. No public repository is needed. The [Vercel CLI guide](https://vercel.com/docs/cli/deploy) describes production deployment.
+This workspace is linked to `mangken-std/tic-tac-play` on Vercel. From a fresh checkout, sign in and run `npx vercel link --scope mangken-std --project tic-tac-play` first. To publish an approved update, run `npx vercel --prod`. No public repository is needed. See the [Vercel CLI guide](https://vercel.com/docs/cli/deploy).
 
 Before submitting, open the production URL in a signed-out browser. Check that it opens without a login, then play a win, a draw and a new round. Submission is a separate step.
 

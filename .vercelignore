@@ -1,0 +1,9 @@
+.env*
+screenshots/
+tests/
+test-results/
+playwright-report/
+playwright.config.ts
+*.md
+verification.txt
+*.tsbuildinfo

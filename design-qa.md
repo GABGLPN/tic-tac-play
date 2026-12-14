@@ -39,7 +39,11 @@ The reference images were downscaled, with unknown original pixel density. I com
 - Tab, Enter and Space worked on native buttons. Focus remained visible after a move. [app/page.tsx:67](app/page.tsx#L67) uses `aria-disabled` to retain focus and the rules reject invalid moves. Each name includes its row, column and contents. The status uses an atomic live region.
 - Playwright exercised reduced motion, hover previews, pressed depth, touch emulation, occupied squares, completed rounds, score carryover, restart and reset.
 - Computed foreground and background colors at 390px gave the following contrast ratios. The heading measured 12.20:1, secondary text 5.01:1, primary action 6.40:1, X and O turn labels 5.44:1 and 4.78:1, win and draw messages 5.57:1 and 5.10:1. On white, X measured 4.45:1 and O 3.10:1. [app/globals.css:118](app/globals.css#L118) darkens O on green to reach 3.27:1.
-- These checks cover Edge and simulated touch. Physical devices, screen reader speech, Safari, Firefox and a public Vercel URL remain unverified. No full WCAG conformance claim is made.
+- These checks cover Edge and simulated touch. Physical devices, screen reader speech, Safari and Firefox remain unverified. No full WCAG conformance claim is made.
+
+## Vercel production check
+
+[The live game](https://tic-tac-play-theta.vercel.app/) returned HTTP 200 without authentication. In separate signed-out Edge contexts at 390 × 844 and 1440 × 900, Playwright verified the starting state, both winners, a draw, cumulative scores, play again, reset and restart. Neither size had horizontal overflow or browser errors.
 
 ## Source size
 
