@@ -1,0 +1,88 @@
+> tic-tac-play@1.0.0 typecheck
+> next typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully
+
+> tic-tac-play@1.0.0 lint
+> eslint .
+
+
+> tic-tac-play@1.0.0 test
+> node --test tests/game.test.ts
+
+✔ X wins on 0,1,2 (1.3822ms)
+✔ X wins on 3,4,5 (0.1322ms)
+✔ X wins on 6,7,8 (0.0757ms)
+✔ X wins on 0,3,6 (0.0824ms)
+✔ X wins on 1,4,7 (0.7984ms)
+✔ X wins on 2,5,8 (0.1151ms)
+✔ X wins on 0,4,8 (0.1012ms)
+✔ X wins on 2,4,6 (0.0771ms)
+✔ O wins on 0,1,2 (0.0955ms)
+✔ O wins on 3,4,5 (0.1466ms)
+✔ O wins on 6,7,8 (0.0917ms)
+✔ O wins on 0,3,6 (0.0573ms)
+✔ O wins on 1,4,7 (0.0485ms)
+✔ O wins on 2,5,8 (0.0705ms)
+✔ O wins on 0,4,8 (0.0432ms)
+✔ O wins on 2,4,6 (0.0607ms)
+✔ X starts and a legal move changes turns without changing the old board (0.2109ms)
+✔ occupied and out-of-range cells do nothing (0.1168ms)
+✔ a draw scores once and locks the board (0.339ms)
+✔ a completed O win rejects moves even on empty cells (0.1291ms)
+✔ two diagonals on the last move count as one win, never a draw (0.2524ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 121.3531
+
+> tic-tac-play@1.0.0 build
+> next build
+
+▲ Next.js 16.5.1 (Turbopack)
+✓ Running next.config.ts took 32ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 308ms
+  Running TypeScript ...
+  Finished TypeScript in 1934ms ...
+  Collecting page data using 5 workers ...
+  Generating static pages using 5 workers (0/4) ...
+  Generating static pages using 5 workers (1/4)
+  Generating static pages using 5 workers (2/4)
+  Generating static pages using 5 workers (3/4)
+✓ Generating static pages using 5 workers (4/4) in 271ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+└ ○ /icon.svg
+
+
+○  (Static)  prerendered as static content
+
+
+> tic-tac-play@1.0.0 test:e2e
+> playwright test
+
+
+Running 10 tests using 1 worker
+
+  ok  1 tests\game.spec.ts:30:3 › touchscreen › tap to win, play again and reset (1.1s)
+  ok  2 tests\game.spec.ts:41:1 › hover previews the next move and a press lowers the tile (641ms)
+  ok  3 tests\game.spec.ts:54:1 › rounds lock, restart keeps scores, reset clears scores and board (1.8s)
+  ok  4 tests\game.spec.ts:99:1 › native keyboard controls preserve focus and respect reduced motion (458ms)
+  ok  5 tests\game.spec.ts:121:3 › layout and interactions at 320x640 (713ms)
+  ok  6 tests\game.spec.ts:121:3 › layout and interactions at 390x844 (1.8s)
+  ok  7 tests\game.spec.ts:121:3 › layout and interactions at 768x1024 (724ms)
+  ok  8 tests\game.spec.ts:121:3 › layout and interactions at 844x390 (727ms)
+  ok  9 tests\game.spec.ts:121:3 › layout and interactions at 1024x768 (750ms)
+  ok 10 tests\game.spec.ts:121:3 › layout and interactions at 1440x900 (1.7s)
+
+  10 passed (14.8s)
